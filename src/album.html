@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>画风册 · 借景 Torii Lens</title>
+<meta name="theme-color" content="#f7f5ef"><meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='15' cy='18' r='13' fill='%23fa6424'/%3E%3Cpath d='M15 6Q17 0 30 1Q25 9 15 6' fill='%23232724'/%3E%3C/svg%3E">
+<style>/*CSS*/</style></head>
+<body>
+<header>
+  <div class="brand"><svg viewBox="0 0 46 48" aria-hidden="true"><ellipse cx="21" cy="28" rx="20" ry="18" fill="#ef5c24"/><path d="M19 10Q22 0 39 1Q34 11 19 10" fill="#232522"/><path d="M22 10Q29 26 19 46" fill="none" stroke="#f7f5ef" stroke-width="1.4"/></svg>借景<span>画风册</span></div>
+  <div class="folio">TORII LENS &nbsp; / &nbsp; 10 STUDIES</div>
+  <a href="overview.jpg" target="_blank" rel="noopener" class="overview">两幕总览 <span>↗</span></a>
+  <a href="index.html" class="live">进入动态原景 <span>↗</span></a>
+</header>
+<main>
+  <section class="spread">
+    <figure>
+      <div id="stage" style="--split:44%">
+        <img id="original" src="plates/base0.webp" alt="原景">
+        <img id="alt" src="plates/ink0.webp" alt="朱墨流火">
+        <div class="divider"><span><svg viewBox="0 0 36 20" aria-hidden="true"><path d="M11 4L5 10L11 16M25 4L31 10L25 16" fill="none" stroke="currentColor" stroke-width="2"/></svg></span></div>
+        <input id="split" type="range" min="0" max="100" value="44" aria-label="拖动对比两幅画的接缝">
+      </div>
+      <figcaption><span id="compareText">左右拖动，比较同一处景物</span><button id="single">只看异景 <span>⤢</span></button></figcaption>
+    </figure>
+    <aside>
+      <div class="switch" role="group" aria-label="切换场景"><button id="gate">一　鸟居</button><button id="fruit">二　星云</button></div>
+      <div class="copy" aria-live="polite">
+        <div class="info"><span id="count"></span><span id="art"></span></div>
+        <h1 id="title"></h1>
+        <p id="body"></p>
+        <label class="where">预览栏目　<select id="topic" aria-label="独立选择栏目"></select></label>
+      </div>
+      <div class="links"><a id="try">框选试玩 <span>↗</span></a><a id="full">动态全景 <span>↗</span></a></div>
+    </aside>
+  </section>
+  <nav id="cards" aria-label="选择画风"></nav>
+</main>
+<footer><div>数字键 1 — 9、0 选画风　·　空格换幕</div><a href="index.html?demo">多窗演示 ↗</a><a href="REFERENCES.md">开源参考 ↗</a></footer>
+<script>/*JS*/</script></body></html>

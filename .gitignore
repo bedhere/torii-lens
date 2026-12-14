@@ -1,0 +1,17 @@
+node_modules/
+.checks/
+desktop/.profile*/
+desktop/.sdk/
+desktop/smoke-*
+*.exe
+*.dll
+*.zip
+*.log
+*.user
+*.pfx
+*.key
+.env*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
